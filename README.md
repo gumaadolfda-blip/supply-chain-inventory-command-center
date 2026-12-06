@@ -28,14 +28,13 @@ A 5-tab Microsoft Excel Business Intelligence and inventory control system built
 
 ## Visual Preview
 
-## Visual Preview
-
 ### Executive Dashboard (KPIs, Category Valuation & Reorder Exposure)
-![Dashboard KPIs and Charts](./dashboard1.png)
-![Dashboard Valuation and Reorder Table](./dashboard2.png)
+![Dashboard KPIs and Charts](https://raw.githubusercontent.com/gumaadolfda-blip/YOUR_NG_REPO_NAME/main/dashboard1.png)
+![Dashboard Valuation and Reorder Table](https://raw.githubusercontent.com/gumaadolfda-blip/YOUR_NG_REPO_NAME/main/dashboard2.png)
 
 ### Suppliers & Master Settings Configuration
-![Suppliers and Settings Tab](./supplier.png)
+![Suppliers and Settings Tab](https://raw.githubusercontent.com/gumaadolfda-blip/YOUR_NG_REPO_NAME/main/supplier.png)
+
 ---
 
 ## How to Use
